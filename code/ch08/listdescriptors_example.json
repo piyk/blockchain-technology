@@ -1,0 +1,23 @@
+{
+  "wallet_name": "lab8",
+  "descriptors": [
+    {
+      "desc": "wpkh([b4e3f5ed/84h/1h/0h]tpubDC3QUzyNJLFENW1qz75ATkef1wkGURb2bvPiBd7ty35wpR9oTzV12aHjzWFr9eZDnL5H9Wqbq6riaHcfa4FR4iv22uFLufe7Ldor9jr2MJF/0/*)#kjuyxlqj",
+      "timestamp": 1764000000,
+      "active": true,
+      "internal": false,
+      "range": [0, 999],
+      "next": 0,
+      "next_index": 0
+    },
+    {
+      "desc": "wpkh([b4e3f5ed/84h/1h/0h]tpubDC3QUzyNJLFENW1qz75ATkef1wkGURb2bvPiBd7ty35wpR9oTzV12aHjzWFr9eZDnL5H9Wqbq6riaHcfa4FR4iv22uFLufe7Ldor9jr2MJF/1/*)#8xe9m2s2",
+      "timestamp": 1764000000,
+      "active": true,
+      "internal": true,
+      "range": [0, 999],
+      "next": 0,
+      "next_index": 0
+    }
+  ]
+}
